@@ -1,0 +1,40 @@
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: turbo3 using 4-mag LUT (pre-M5 hardware)
+ggml_metal_library_init: turbo3 sparse V dequant enabled (opt-out: TURBO_SPARSE_V=0)
+ggml_metal_library_init: loaded in 0.067 sec
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 12713.12 MB
+main: n_parallel is set to auto, using n_parallel = 4 and kv_unified = true
+system info: n_threads = 4, n_threads_batch = 4, total_threads = 10
+
+system_info: n_threads = 4 (n_threads_batch = 4) / 10 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+Running without SSL
+init: using 9 threads for HTTP server
+start: binding port with default address family
+main: loading model
+srv    load_model: loading model 'qwen2.5-coder-14b-instruct-q4_k_m-00002-of-00002.gguf'
+common_init_result: fitting params to device memory, for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on
+llama_model_load: error loading model: illegal split file idx: 1 (file: qwen2.5-coder-14b-instruct-q4_k_m-00002-of-00002.gguf), model must be loaded with the first split
+llama_model_load_from_file_impl: failed to load model
+llama_params_fit: encountered an error while trying to fit params to free device memory: failed to load model
+llama_params_fit: fitting params to free memory took 0.00 seconds
+llama_model_load_from_file_impl: using device MTL0 (Apple M4) (unknown id) - 12123 MiB free
+llama_model_load: error loading model: illegal split file idx: 1 (file: qwen2.5-coder-14b-instruct-q4_k_m-00002-of-00002.gguf), model must be loaded with the first split
+llama_model_load_from_file_impl: failed to load model
+common_init_from_params: failed to load model 'qwen2.5-coder-14b-instruct-q4_k_m-00002-of-00002.gguf'
+srv    load_model: failed to load model, 'qwen2.5-coder-14b-instruct-q4_k_m-00002-of-00002.gguf'
+srv    operator(): operator(): cleaning up before exit...
+main: exiting due to model loading error

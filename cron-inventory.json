@@ -1,0 +1,17 @@
+[
+  {"id": "ee39ebf7-8625-4268-87ae-218a995afbf1", "name": "Security Monitor (Hourly)", "schedule": "cron 0 * * * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "1bcf4270-2683-4e0a-9d27-8203b5884c31", "name": "Session Memory Checkpoint", "schedule": "every 30m", "model": null, "sessionTarget": "isolated"},
+  {"id": "781ee73b-99a7-4383-bfc8-494fcfb7e4ac", "name": "6hourly-usage-snapshot", "schedule": "cron 0 */6 * * * @ UTC", "model": null, "sessionTarget": "main"},
+  {"id": "8a61bdf9-9471-4381-bc40-b5394a0c9110", "name": "Session Transcript Processor", "schedule": "cron 30 8,14,22 * * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "050c4767-3e40-44a7-85b5-17f00013ef49", "name": "Memory Consolidation (Daily)", "schedule": "cron 0 8,14,23 * * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "57fb0ed0-d707-4a34-a071-67f36b628522", "name": "QMD Vault Reindex", "schedule": "cron 0 9,15,23 * * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "002587f5-4191-4d04-908b-b85dd3c07488", "name": "daily-usage-snapshot", "schedule": "cron 0 6 * * * @ UTC", "model": null, "sessionTarget": "main"},
+  {"id": "3cbb2942-2378-46a0-915d-1908db5667f8", "name": "Memory Palace Maintenance", "schedule": "cron 0 3 * * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "d3ccb8ac-e64e-4864-afbb-64ad27b30908", "name": "Morning Market Pulse", "schedule": "cron 0 6 * * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "723431e3-7462-4d94-b567-55f58aa69bc2", "name": "gemini-takeout-fact-export", "schedule": "cron 0 8 * * * @ America/Chicago", "model": null, "sessionTarget": "main"},
+  {"id": "40ed8f8d-82e9-4fff-9ab0-c67f96bb32f7", "name": "Weekly Memory Maintenance", "schedule": "cron 0 3 * * 0 @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "4a5d57bd-cc28-4931-9eee-64ce2730e6eb", "name": "Entity Page Updater (Weekly)", "schedule": "cron 0 9 * * 0 @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "6c3bb6c9-a506-4d38-8ff6-6c5c467f506d", "name": "Fact Promotion (Weekly)", "schedule": "cron 0 10 * * 0 @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "fc158d1e-6891-4d75-b2ec-058ecaf5a50b", "name": "Memory Palace Monthly", "schedule": "cron 0 3 1 * * @ America/Chicago", "model": null, "sessionTarget": "isolated"},
+  {"id": "72ac0c32-102a-4318-81bc-54f0df341e1e", "name": "Monthly Security Audit", "schedule": "cron 0 9 1 * * @ America/Chicago", "model": null, "sessionTarget": "isolated"}
+]

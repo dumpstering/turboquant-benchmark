@@ -1,0 +1,8 @@
+[
+  {"id": 1, "prompt": "Summarize the key points of this text: [insert 500-word sample about IT operations]", "category": "summarization"},
+  {"id": 2, "prompt": "Write a Python script that reads a CSV file and outputs the top 10 rows by a specified column", "category": "coding"},
+  {"id": 3, "prompt": "Draft a professional Slack message to my team about a system maintenance window tonight from 10pm-2am CST", "category": "writing"},
+  {"id": 4, "prompt": "Explain the difference between ITIL incident management and problem management in 3 paragraphs", "category": "explanation"},
+  {"id": 5, "prompt": "Review this Jira JQL query and suggest improvements: project = ITS AND status != Done AND created >= -30d ORDER BY priority DESC", "category": "review"},
+  {"id": 6, "prompt": "Generate a weekly IT status report outline with sections for support metrics, open projects, and blockers", "category": "generation"}
+]

@@ -1,0 +1,9 @@
+-rw-r--r--  1 open  staff   7.6G Apr  5 16:12 /Users/open/models/gemma-4-E4B-it-Q8_0.gguf
+-rw-r--r--  1 open  staff   7.5G Apr  5 16:06 /Users/open/models/qwen2.5-coder-14b-instruct-q4_k_m-00001-of-00002.gguf
+-rw-r--r--  1 open  staff   5.3G Apr  5 16:05 /Users/open/models/Qwen3.5-9B-Q4_K_M.gguf
+-rw-r--r--  1 open  staff   4.6G Apr  5 16:07 /Users/open/models/gemma-4-E4B-it-Q4_K_M.gguf
+-rw-r--r--  1 open  staff   4.4G Apr  5 16:05 /Users/open/models/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf
+-rw-r--r--  1 open  staff   4.4G Apr  5 16:06 /Users/open/models/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf
+-rw-r--r--  1 open  staff   3.7G Apr  5 15:38 /Users/open/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf
+-rw-r--r--  1 open  staff   942M Apr  5 16:06 /Users/open/models/qwen2.5-coder-14b-instruct-q4_k_m-00002-of-00002.gguf
+-rw-r--r--  1 open  staff   658M Apr  5 15:38 /Users/open/models/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf

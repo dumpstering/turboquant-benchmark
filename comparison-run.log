@@ -1,0 +1,82 @@
+Running model comparison...
+Output: /Users/open/benchmark/comparison-results.jsonl
+
+--- Testing Gemma 4 E4B ---
+  Starting llama-server with gemma-4-E4B-it-Q4_K_M.gguf...
+  Server up, PID=69881
+  Running: market_pulse... 256t in 10042ms
+  Running: memory_consolidation... 512t in 19613ms
+  Running: security_monitor... 256t in 9876ms
+  Running: fact_promotion... 2t in 559ms
+  Running: entity_extraction... 101t in 4173ms
+  Running: vault_reindex... 128t in 5028ms
+  Running: usage_snapshot... 256t in 9839ms
+
+--- Testing DeepSeek R1 Distill 7B ---
+  Starting llama-server with DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf...
+  Server up, PID=69903
+  Running: market_pulse... 256t in 12230ms
+  Running: memory_consolidation... 512t in 23420ms
+  Running: security_monitor... 256t in 11874ms
+  Running: fact_promotion... 256t in 11847ms
+  Running: entity_extraction... 384t in 17945ms
+  Running: vault_reindex... 128t in 6050ms
+  Running: usage_snapshot... 256t in 11674ms
+
+--- Testing Qwen2.5 Coder 7B ---
+  Starting llama-server with Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf...
+  Server up, PID=69953
+  Running: market_pulse... 179t in 8418ms
+  Running: memory_consolidation... 234t in 11056ms
+  Running: security_monitor... 63t in 3246ms
+  Running: fact_promotion... 149t in 7007ms
+  Running: entity_extraction... 72t in 3560ms
+  Running: vault_reindex... 13t in 809ms
+  Running: usage_snapshot... 91t in 4286ms
+
+--- Testing MiniMax M2.7 ---
+  Running: market_pulse... 47t in 5372ms
+  Running: memory_consolidation... 6t in 18365ms
+  Running: security_monitor... 62t in 5169ms
+  Running: fact_promotion... 65t in 35441ms
+  Running: entity_extraction... 25t in 3627ms
+  Running: vault_reindex... 15t in 4244ms
+  Running: usage_snapshot... 42t in 22847ms
+
+--- Testing Claude Haiku 4.5 ---
+  Running: market_pulse... 38t in 7650ms
+  Running: memory_consolidation... 8t in 22662ms
+  Running: security_monitor... 67t in 5323ms
+  Running: fact_promotion... 30t in 46142ms
+  Running: entity_extraction... 29t in 4200ms
+  Running: vault_reindex... 11t in 3377ms
+  Running: usage_snapshot... 58t in 16483ms
+
+--- Testing Claude Sonnet 4.5 ---
+  Running: market_pulse... 59t in 6098ms
+  Running: memory_consolidation... 37t in 47739ms
+  Running: security_monitor... 60t in 5257ms
+  Running: fact_promotion... 62t in 12186ms
+  Running: entity_extraction... 30t in 3738ms
+  Running: vault_reindex... 12t in 2703ms
+  Running: usage_snapshot... 38t in 4393ms
+
+--- Testing Claude Opus 4.6 ---
+  Running: market_pulse... 57t in 9155ms
+  Running: memory_consolidation... 19t in 26321ms
+  Running: security_monitor... 72t in 4979ms
+  Running: fact_promotion... 71t in 36558ms
+  Running: entity_extraction... 29t in 3483ms
+  Running: vault_reindex... 21t in 3266ms
+  Running: usage_snapshot... 58t in 4511ms
+
+Done. 49 results written to /Users/open/benchmark/comparison-results.jsonl
+
+=== SUMMARY ===
+deepseek-r1-7b      : 7/7 OK |  21.5 tok/s |  13577ms avg
+gemma-4-E4B-it      : 7/7 OK |  22.4 tok/s |   8447ms avg
+haiku               : 7/7 OK |   4.6 tok/s |  15120ms avg
+minimax-m2.7        : 7/7 OK |   5.0 tok/s |  13581ms avg
+opus                : 7/7 OK |   7.3 tok/s |  12610ms avg
+qwen2.5-coder-7b    : 7/7 OK |  20.1 tok/s |   5483ms avg
+sonnet              : 7/7 OK |   6.9 tok/s |  11731ms avg
