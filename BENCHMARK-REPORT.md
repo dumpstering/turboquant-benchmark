@@ -1,5 +1,5 @@
 # TurboQuant Benchmark Report
-Generated: 2026-04-09 21:19 
+Generated: 2026-04-09 23:36 
 
 ## Executive Summary
 - **Hardware:** Mac Mini M4 (16GB unified memory, ~12GB usable after macOS)
